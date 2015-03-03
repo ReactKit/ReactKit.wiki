@@ -1,6 +1,6 @@
 ### Using [Carthage](https://github.com/Carthage/Carthage)
 
-1. Create `Cartfile` ([example](https://github.com/ReactKit/ReactKitCatalog/blob/master/Cartfile))
+1. Create `Cartfile` ([example](https://github.com/ReactKit/ReactKit/blob/master/Cartfile))
 2. `carthage update --use-submodules`
 3. Drag-and-drop dependency xcodeproj files in `Carthage.checkout` to your app project.
 4. Go to "General -> Targets -> Embedded Binaries -> + Add Items" and select each dependency framework.
