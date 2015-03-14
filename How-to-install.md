@@ -17,7 +17,7 @@ pod 'ReactKit'
 github "ReactKit/ReactKit"
 ```
 
-2. `carthage update --use-submodules`
+2. `carthage update`, or `carthage update --use-submodules` (recommended to add as git-submodules)
 3. Drag-and-drop dependency xcodeproj files in `Carthage/Checkouts` to your app project.
 4. Go to "General -> Targets -> Embedded Binaries -> + Add Items" and select each dependency framework.
 
