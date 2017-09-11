@@ -1,7 +1,7 @@
 ### Using CocoaPods
 
 1. Add `Podfile`
-    ```
+```
 platform :ios, '8.0'
 use_frameworks!
 
@@ -13,7 +13,7 @@ pod 'ReactKit'
 ### Using [Carthage](https://github.com/Carthage/Carthage)
 
 1. Create `Cartfile` or `Cartfile.private`
-    ```
+```
 github "ReactKit/ReactKit"
 ```
 
